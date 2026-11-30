@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090910">
+<title>ANDREY — Creator & Video Editor</title>
+<meta name="description" content="ANDREY — видеомонтаж, Photoshop, дизайн и цифровые проекты.">
+<meta property="og:title" content="ANDREY — личная страница">
+<meta property="og:description" content="Монтаж • Photoshop • Дизайн • KARY STORE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090910;--panel:#141420;--muted:#a3a1b5;--purple:#9b7cff;--pink:#e28bff;--line:#ffffff16}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(100px);opacity:.22;pointer-events:none;z-index:-1;animation:float 12s ease-in-out infinite alternate}
+body:before{background:#7147ff;top:-130px;left:-140px}body:after{background:#b43bdb;right:-160px;bottom:-130px;animation-delay:-5s}
+@keyframes float{to{transform:translate(80px,60px) scale(1.25)}}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{50%{box-shadow:0 0 34px #9b7cff55}}
+a{color:inherit;text-decoration:none}.wrap{width:min(720px,calc(100% - 34px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:23px 0;font-size:11px;letter-spacing:2px;font-weight:900;color:#d8d2ed}.mark{display:flex;gap:9px;align-items:center}.mark i{width:9px;height:9px;background:var(--purple);border-radius:50%;box-shadow:0 0 16px var(--purple)}
+.hero{text-align:center;padding:54px 0 36px;animation:rise .8s both}.avatar{width:112px;height:112px;margin:0 auto 23px;border-radius:34px;background:linear-gradient(145deg,#29203f,#11111b 60%,#3a2459);border:1px solid #c3a6ff66;display:grid;place-items:center;font-size:48px;font-weight:900;letter-spacing:-5px;color:#e7d9ff;box-shadow:0 0 0 8px #9b7cff0d,0 18px 55px #8e5cff35;animation:pulse 4s infinite}
+.eyebrow{color:#bba8ff;font-size:10px;letter-spacing:3px;font-weight:900;text-transform:uppercase}.hero h1{font-size:clamp(46px,12vw,78px);line-height:.98;letter-spacing:-5px;margin:13px 0 12px}.hero h1 span{background:linear-gradient(100deg,#fff 10%,#c9b4ff 55%,#e99aff);-webkit-background-clip:text;background-clip:text;color:transparent}.role{color:#d8d2e7;font-size:14px;font-weight:700}.intro{max-width:500px;margin:18px auto 0;color:var(--muted);font-size:13px;line-height:1.85}
+.actions{display:grid;gap:11px;margin:28px auto 0;max-width:430px}.btn{min-height:57px;padding:15px 18px;border-radius:17px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);background:#ffffff09;font-size:13px;font-weight:800;transition:transform .2s,border-color .2s,background .2s}.btn:hover{transform:translateY(-3px);border-color:#b49bff88;background:#ffffff12}.btn.primary{background:linear-gradient(105deg,#7653db,#a46de9);border-color:transparent;box-shadow:0 12px 34px #8258d944}.btn .sub{display:block;color:#ded3ff;font-size:10px;font-weight:500;margin-top:3px}.arrow{font-size:18px;color:#d9c9ff}
+section{padding:33px 0;animation:rise .7s both}.section-tag{font-size:10px;color:#bba8ff;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}.heading{font-size:27px;letter-spacing:-1.2px;margin:8px 0 18px}.about{border:1px solid var(--line);border-radius:24px;padding:23px;background:linear-gradient(145deg,#ffffff0c,#ffffff04)}.about p{color:#b9b6c9;font-size:13px;line-height:1.9;margin:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{border:1px solid #a88cff35;background:#a88cff12;color:#d9caff;border-radius:30px;padding:8px 11px;font-size:10px;font-weight:800}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px}.skill b{font-size:13px}.skill p{font-size:11px;color:var(--muted);line-height:1.6;margin:7px 0 0}
+.store{position:relative;overflow:hidden;border:1px solid #a78bfa55;border-radius:25px;padding:23px;background:linear-gradient(125deg,#241747,#171327 65%,#2a1741)}.store:after{content:"K";position:absolute;right:10px;top:-38px;font-size:190px;font-weight:900;color:#ffffff08;pointer-events:none}.store .section-tag{color:#d5c2ff}.store h3{font-size:25px;margin:9px 0}.store p{font-size:12px;color:#d0c8df;line-height:1.8;max-width:420px}.store-link{display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:13px 17px;background:#fff;color:#21163b;border-radius:13px;font-size:12px;font-weight:900;transition:transform .2s}.store-link:hover{transform:translateY(-2px)}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.social{padding:16px;border:1px solid var(--line);background:#ffffff08;border-radius:16px;font-size:12px;font-weight:800;display:flex;justify-content:space-between}.social span{color:#b9a5ff}
+footer{text-align:center;padding:28px 0 42px;color:#777488;font-size:10px;letter-spacing:1px}
+@media(max-width:420px){.hero{padding-top:42px}.hero h1{letter-spacing:-3px}.skills{grid-template-columns:1fr}.about,.store{padding:19px}.heading{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="mark"><i></i> PERSONAL PAGE</div><div>ANDREY / 01</div></header>
+<main>
+<div class="hero">
+  <div class="avatar" aria-label="Логотип ANDREY">A.</div>
+  <div class="eyebrow">CREATOR • DIGITAL • DESIGN</div>
+  <h1><span>ANDREY</span></h1>
+  <div class="role">Видеомонтажёр · Photoshop-дизайнер</div>
+  <p class="intro">Создаю визуал, монтирую видео, экспериментирую с digital-инструментами и развиваю собственные проекты. Здесь — немного обо мне и всё важное в одном месте.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://t.me/Karystorebot" target="_blank" rel="noopener"><span>💜 KARY STORE<span class="sub">Мой цифровой магазин в Telegram</span></span><span class="arrow">↗</span></a>
+    <a class="btn" href="#about"><span>👋 Обо мне<span class="sub">Кто я и чем занимаюсь</span></span><span class="arrow">↓</span></a>
+    <a class="btn" href="#skills"><span>⚡ Мои навыки<span class="sub">Монтаж, Photoshop и дизайн</span></span><span class="arrow">↓</span></a>
+  </div>
+</div>
+<section id="about">
+  <div class="section-tag">01 / ABOUT ME</div><h2 class="heading">Немного обо мне</h2>
+  <div class="about"><p>Я Андрей. Занимаюсь видеомонтажом и работаю с графикой в Photoshop. Люблю современные визуальные решения, динамичный монтаж и идеи, которые можно превратить в полноценный проект. Сейчас развиваю свои направления и создаю цифровые продукты.</p><div class="chips"><span class="chip">Video editing</span><span class="chip">Photoshop</span><span class="chip">Digital projects</span><span class="chip">Content creation</span></div></div>
+</section>
+<section id="skills">
+  <div class="section-tag">02 / WHAT I DO</div><h2 class="heading">Чем занимаюсь</h2>
+  <div class="skills">
+    <article class="skill"><b>🎬 Видеомонтаж</b><p>Динамичные ролики, Shorts, Reels и TikTok-контент.</p></article>
+    <article class="skill"><b>🎨 Photoshop</b><p>Визуал, обложки, баннеры, аватары и оформление.</p></article>
+    <article class="skill"><b>🚀 Digital-проекты</b><p>Запускаю и развиваю собственные онлайн-проекты.</p></article>
+    <article class="skill"><b>💡 Новые идеи</b><p>Изучаю инструменты и превращаю задумки в результат.</p></article>
+  </div>
+</section>
+<section>
+  <div class="store">
+    <div class="section-tag">MY PROJECT</div><h3>KARY STORE</h3>
+    <p>Мой цифровой магазин в Telegram. Подписки, цифровые товары и услуги дизайна — каталог и оформление заказа прямо в боте.</p>
+    <a class="store-link" href="https://t.me/Karystorebot" target="_blank" rel="noopener">Открыть Telegram-магазин <span>↗</span></a>
+  </div>
+</section>
+<section>
+  <div class="section-tag">03 / FIND ME</div><h2 class="heading">Я в сети</h2>
+  <div class="socials"><a class="social" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok <span>ANDREY ↗</span></a><a class="social" href="https://t.me/Karystorebot" target="_blank" rel="noopener">Telegram <span>KARY STORE ↗</span></a></div>
+</section>
+</main>
+<footer>MADE WITH IDEAS · ANDREY © 2026</footer>
+</div>
+</body>
+</html>
